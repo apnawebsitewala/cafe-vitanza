@@ -262,7 +262,7 @@ nav{background:linear-gradient(140deg,rgba(20,48,32,.93),rgba(14,42,27,.9));bord
         <div class="hero-inner">
           <span class="tablechip"><i></i>TABLE <span class="tblnum">07</span> · QR SCANNED</span>
           <h1>Cafe <span>Vitanza</span></h1>
-          <div class="sub">ITALIAN COFFEE & DESSERTS · KONDAGAON</div>
+          <div class="sub">ITALIAN COFFEE & DESSERTS · CHANDRAPUR</div>
           <div class="stats"><span><b>★ 4.8</b> Google rating</span><span><b>1,240+</b> reviews</span><span>Open till 11 PM</span></div>
         </div>
       </div>
@@ -392,7 +392,7 @@ function tbl(){return TABLE<10?'0'+TABLE:''+TABLE}
 var TOKENS={1:'k7x2p',2:'m9q4z',3:'r3t8w',4:'v5n1s',5:'b6y0d',6:'h2j7f',7:'p4k9x',8:'s8m3q',9:'t1v6b',10:'w5z2n',11:'x9r4t',12:'d3f8y',13:'g6h1k',14:'j0m5s',15:'q7w2p'};
 var _tkn='';try{_tkn=new URLSearchParams(location.search).get('tkn')||''}catch(e){}
 var _ok=(TOKENS[TABLE]===_tkn);
-var CAFE_LAT=19.584000,CAFE_LNG=81.663000,CAFE_RADIUS_M=750;
+var CAFE_LAT=19.961500,CAFE_LNG=79.299700,CAFE_RADIUS_M=750;
 var DEMO_MODE=false;try{DEMO_MODE=new URLSearchParams(location.search).get('demo')==='1'}catch(e){}
 function distM(lat,lng){var R=6371000,dLa=(lat-CAFE_LAT)*Math.PI/180,dLo=(lng-CAFE_LNG)*Math.PI/180,a=Math.sin(dLa/2)*Math.sin(dLa/2)+Math.cos(CAFE_LAT*Math.PI/180)*Math.cos(lat*Math.PI/180)*Math.sin(dLo/2)*Math.sin(dLo/2);return 2*R*Math.asin(Math.min(1,Math.sqrt(a)))}
 var liveOrders=[
